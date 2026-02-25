@@ -1,0 +1,68 @@
+/* =============================================
+   MONFIT — DESIGN TOKENS
+   World: Dark performance gym, 6am intensity
+   ============================================= */
+
+:root {
+    /* --- Surfaces (same hue, lightness shift only) --- */
+    --canvas: #0a0a0f;
+    --surface-1: #141418;
+    --surface-2: #1e1e26;
+    --surface-3: #262630;
+
+    /* --- Borders (whisper-quiet) --- */
+    --border: rgba(255, 255, 255, 0.07);
+    --border-soft: rgba(255, 255, 255, 0.04);
+    --border-emphasis: rgba(255, 255, 255, 0.14);
+    --border-focus: rgba(249, 115, 22, 0.6);
+
+    /* --- Brand Accent: Elite Orange --- */
+    --accent: #f97316;
+    --accent-dim: rgba(249, 115, 22, 0.12);
+    --accent-hover: #fb923c;
+
+    /* --- Semantic --- */
+    --success: #4ade80;
+    --success-dim: rgba(74, 222, 128, 0.12);
+    --warning: #fbbf24;
+    --destructive: #f87171;
+
+    /* --- Text hierarchy --- */
+    --text-primary: #f0f0f5;
+    --text-secondary: #9b9ba8;
+    --text-tertiary: #6b6b7a;
+    --text-muted: #3e3e4d;
+
+    /* --- Controls --- */
+    --control-bg: #1a1a22;
+    --control-border: rgba(255, 255, 255, 0.1);
+
+    /* --- Typography --- */
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    /* --- Spacing (base 4px) --- */
+    --sp-1: 4px;
+    --sp-2: 8px;
+    --sp-3: 12px;
+    --sp-4: 16px;
+    --sp-5: 20px;
+    --sp-6: 24px;
+    --sp-8: 32px;
+    --sp-10: 40px;
+    --sp-12: 48px;
+    --sp-16: 64px;
+
+    /* --- Radii --- */
+    --r-sm: 4px;
+    --r-md: 8px;
+    --r-lg: 12px;
+    --r-xl: 16px;
+    --r-full: 9999px;
+
+    /* --- Transitions --- */
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --t-fast: 120ms;
+    --t-base: 200ms;
+    --t-slow: 300ms;
+}
